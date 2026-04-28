@@ -1,0 +1,131 @@
+/* quito los margenes y paddings por defecto */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  color: #003087;
+  font-size: 22px;
+}
+
+/* barra de arriba azul con el nombre del portal */
+nav {
+  background-color: #003087;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+}
+
+nav .logo {
+  color: #ffffff;
+  font-size: 22px;
+}
+
+nav .nav-links {
+  color: #ffffff;
+  font-size: 22px;
+}
+
+/* zona azul grande con el titulo principal */
+.hero {
+  background-color: #003087;
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 400;
+}
+
+/* contenedor que pone el menu y el contenido uno al lado del otro */
+.main-content {
+  display: flex;
+  min-height: 600px;
+  background-color: #ffffff;
+}
+
+/* menu gris de la izquierda con los enlaces */
+.sidebar {
+  background-color: #d9d9d9;
+  width: 220px;
+  min-width: 220px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.sidebar a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+/* zona derecha donde van los botones y avisos */
+.content {
+  flex: 1;
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* los tres botones azules principales */
+.btn-accion {
+  display: block;
+  background-color: #003087;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 22px;
+  padding: 22px 30px;
+  border-radius: 10px;
+  max-width: 500px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.btn-accion:hover {
+  background-color: #00205e;
+}
+
+/* cuadro azul clarito para el telefono de ayuda */
+.help-section {
+  background-color: #e8f0fe;
+  border-radius: 10px;
+  padding: 22px 30px;
+  max-width: 500px;
+  color: #003087;
+  font-size: 22px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* aviso gris para recordar la cita */
+.notice {
+  background: linear-gradient(to right, #aaaaaa, #dddddd);
+  border-radius: 10px;
+  padding: 22px 30px;
+  max-width: 650px;
+  color: #111111;
+  font-size: 20px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* pie de pagina igual que la barra de arriba */
+footer {
+  background-color: #003087;
+  color: #ffffff;
+  text-align: center;
+  padding: 18px 40px;
+  font-size: 22px;
+}
